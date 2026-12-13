@@ -1,0 +1,38 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local runtime state (request logs, benchmark reports, saved OCR raw output)
+outputs/
+*.log.tmp
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials
+*.pem
+*.key
+secrets/
+
+# Runtime logs
+*.log
+*.log.*
